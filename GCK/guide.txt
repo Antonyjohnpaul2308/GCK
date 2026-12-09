@@ -1,0 +1,40 @@
+Here is the quick guide to run the project on Windows:
+
+### 1. Start the Backend & Frontend Server
+
+Open PowerShell in `C:\Users\ELCOT\Documents\GCK` and run:
+
+```powershell
+cd C:\Users\ELCOT\Documents\GCK
+.venv\Scripts\python.exe app.py
+```
+
+### 2. Check Terminal Output (Database Status)
+
+You will see a log line showing whether MongoDB connected:
+- **MongoDB connected:** `Database status: CONNECTED | mode=mongodb | url=... | db_name=gated_community_kitchen`
+- **Fallback mode:** `Database status: NOT CONNECTED to MongoDB | mode=local_fallback | ...`
+
+*(To use MongoDB, ensure `MONGO_URI` is set in [.env](file:///c:/Users/ELCOT/Documents/GCK/.env) and MongoDB/Atlas is running.)*
+
+### 3. Open the App
+
+- **Web App:** `http://127.0.0.1:5000`
+- **Health / DB Check:** `http://127.0.0.1:5000/api/health`
+
+### 4. Sign In or Sign Up
+
+- **New user:** Click **Sign Up / Register**, choose **Customer**, **Home Chef**, or **Delivery Partner**, and create an account.
+- **Demo accounts:**
+  - Customer: `ananya@emeraldheights.in` / Flat `B-402` / `customer123`
+  - Home Chef: `priya.chef@emeraldheights.in` / Flat `A-204` / `chef123`
+  - Delivery Partner: `arun.delivery@emeraldheights.in` / Flat `Ground Floor` / `delivery123`
+  - Admin: `admin@emeraldheights.in` / Flat `Admin-01` / `Admin@123`
+
+### 5. Run Tests (Optional)
+
+```powershell
+.venv\Scripts\python.exe -m unittest test_app.py -v
+```
+
+*(Full details are also in [SETUP_AND_RUN_GUIDE.md](file:///c:/Users/ELCOT/Documents/GCK/SETUP_AND_RUN_GUIDE.md).)*
